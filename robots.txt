@@ -1,0 +1,9 @@
+User-agent: Googlebot
+Allow: /
+
+User-agent: *
+Disallow: /$
+Disallow: /?
+Disallow: /index.html
+Disallow: /index$
+Disallow: /index?
